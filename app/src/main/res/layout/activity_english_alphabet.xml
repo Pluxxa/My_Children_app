@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/layout/activity_alphabet.xml -->
+<GridLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/alphabetGrid"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:columnCount="4"
+    android:padding="16dp"
+    android:layout_gravity="center">
+
+    <!-- Кнопки для каждой буквы -->
+    <Button
+        android:id="@+id/buttonletter_a"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="A" />
+
+    <Button
+        android:id="@+id/buttonletter_b"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="B" />
+
+    <Button
+        android:id="@+id/buttonletter_c"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="C" />
+
+    <Button
+        android:id="@+id/buttonletter_d"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="D" />
+
+    <Button
+        android:id="@+id/buttonletter_e"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="E" />
+
+    <Button
+        android:id="@+id/buttonletter_f"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="F" />
+
+    <Button
+        android:id="@+id/buttonletter_g"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="G" />
+
+    <Button
+        android:id="@+id/buttonletter_h"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="H" />
+
+    <Button
+        android:id="@+id/buttonletter_i"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="I" />
+
+    <Button
+        android:id="@+id/buttonletter_j"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="J" />
+
+    <Button
+        android:id="@+id/buttonletter_k"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="K" />
+
+    <Button
+        android:id="@+id/buttonletter_l"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="L" />
+
+    <Button
+        android:id="@+id/buttonletter_m"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="M" />
+
+    <Button
+        android:id="@+id/buttonletter_n"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="N" />
+
+    <Button
+        android:id="@+id/buttonletter_o"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="O" />
+
+    <Button
+        android:id="@+id/buttonletter_p"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="P" />
+
+    <Button
+        android:id="@+id/buttonletter_q"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="Q" />
+
+    <Button
+        android:id="@+id/buttonletter_r"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="R" />
+
+    <Button
+        android:id="@+id/buttonletter_s"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="S" />
+
+    <Button
+        android:id="@+id/buttonletter_t"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="T" />
+
+    <Button
+        android:id="@+id/buttonletter_u"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="U" />
+
+    <Button
+        android:id="@+id/buttonletter_v"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="V" />
+
+    <Button
+        android:id="@+id/buttonletter_w"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="W" />
+
+    <Button
+        android:id="@+id/buttonletter_x"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="X" />
+
+    <Button
+        android:id="@+id/buttonletter_y"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="Y" />
+
+    <Button
+        android:id="@+id/buttonletter_z"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="Z" />
+
+</GridLayout>

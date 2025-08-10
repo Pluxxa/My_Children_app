@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/layout/activity_alphabet.xml -->
+<GridLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/alphabetGrid"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:columnCount="4"
+    android:padding="16dp"
+    android:layout_gravity="center">
+
+    <!-- Кнопки для каждой буквы -->
+    <Button
+        android:id="@+id/buttonletter1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="А" />
+
+    <Button
+        android:id="@+id/buttonletter2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="Б" />
+
+    <Button
+        android:id="@+id/buttonletter3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="В" />
+
+    <Button
+        android:id="@+id/buttonletter4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="Г" />
+
+    <Button
+        android:id="@+id/buttonletter5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="Д" />
+
+    <Button
+        android:id="@+id/buttonletter6"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="Е" />
+
+    <Button
+        android:id="@+id/buttonletter7"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="Ё" />
+
+    <Button
+        android:id="@+id/buttonletter8"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="Ж" />
+
+    <Button
+        android:id="@+id/buttonletter9"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="З" />
+
+    <Button
+        android:id="@+id/buttonletter10"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="И" />
+
+    <Button
+        android:id="@+id/buttonletter11"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="Й" />
+
+    <Button
+        android:id="@+id/buttonletter12"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="К" />
+
+    <Button
+        android:id="@+id/buttonletter13"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="Л" />
+
+    <Button
+        android:id="@+id/buttonletter14"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="М" />
+
+    <Button
+        android:id="@+id/buttonletter15"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="Н" />
+
+    <Button
+        android:id="@+id/buttonletter16"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="О" />
+
+    <Button
+        android:id="@+id/buttonletter17"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="П" />
+
+    <Button
+        android:id="@+id/buttonletter18"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="Р" />
+
+    <Button
+        android:id="@+id/buttonletter19"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="С" />
+
+    <Button
+        android:id="@+id/buttonletter20"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="Т" />
+
+    <Button
+        android:id="@+id/buttonletter21"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="У" />
+
+    <Button
+        android:id="@+id/buttonletter22"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="Ф" />
+
+    <Button
+        android:id="@+id/buttonletter23"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="Х" />
+
+    <Button
+        android:id="@+id/buttonletter24"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="Ц" />
+
+    <Button
+        android:id="@+id/buttonletter25"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="Ч" />
+
+    <Button
+        android:id="@+id/buttonletter26"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="Ш" />
+
+    <Button
+        android:id="@+id/buttonletter27"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="Щ" />
+
+    <Button
+        android:id="@+id/buttonletter28"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="Ъ" />
+
+    <Button
+        android:id="@+id/buttonletter29"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="Ы" />
+
+    <Button
+        android:id="@+id/buttonletter30"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="Ь" />
+
+    <Button
+        android:id="@+id/buttonletter31"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="Э" />
+
+    <Button
+        android:id="@+id/buttonletter32"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="Ю" />
+
+    <Button
+        android:id="@+id/buttonletter33"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:text="Я" />
+
+</GridLayout>

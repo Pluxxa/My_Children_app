@@ -1,0 +1,15 @@
+# Android Studio
+/.idea
+/.gradle
+/build
+/captures
+*.iml
+*.log
+local.properties
+
+# Gradle
+.gradle
+
+# Keystores
+*.jks
+*.keystore

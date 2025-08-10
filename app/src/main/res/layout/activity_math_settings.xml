@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Выберите диапазон чисел"
+        android:textSize="18sp"
+        android:layout_gravity="center_horizontal" />
+
+    <!-- Ряд кнопок диапазонов -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="4"
+        android:layout_marginTop="8dp">
+
+        <Button
+            style="@style/RangeButtonStyle"
+            android:text="1-10"
+            android:id="@+id/range1Button" />
+
+        <Button
+            style="@style/RangeButtonStyle"
+            android:text="1-50"
+            android:id="@+id/range2Button" />
+
+        <Button
+            android:id="@+id/range3Button"
+            style="@style/RangeButtonStyle"
+            android:layout_width="53dp"
+            android:text="1-100" />
+
+        <Button
+            style="@style/RangeButtonStyle"
+            android:text="1-500"
+            android:id="@+id/range4Button" />
+    </GridLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Выберите операции"
+        android:textSize="18sp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="16dp" />
+
+    <!-- Ряд кнопок операций -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="4"
+        android:layout_marginTop="8dp">
+
+        <Button
+            style="@style/OperationButtonStyle"
+            android:text="+"
+            android:id="@+id/additionButton" />
+
+        <Button
+            style="@style/OperationButtonStyle"
+            android:text="-"
+            android:id="@+id/subtractionButton" />
+
+        <Button
+            style="@style/OperationButtonStyle"
+            android:text="*"
+            android:id="@+id/multiplicationButton" />
+
+        <Button
+            style="@style/OperationButtonStyle"
+            android:text="/"
+            android:id="@+id/divisionButton" />
+    </GridLayout>
+
+    <!-- Кнопка для запуска -->
+    <Button
+        android:id="@+id/startExercise"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Начать упражнение" />
+
+</LinearLayout>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center">
+
+    <TextView
+        android:id="@+id/tvMathInfo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Настройте уровень сложности:"
+        android:textSize="18sp"
+        android:paddingBottom="24dp" />
+
+    <!-- Ряд для диапазонов чисел -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:rowCount="2"
+        android:columnCount="3"
+        android:paddingBottom="24dp">
+
+        <Button
+            android:id="@+id/btnRange1To10"
+            style="@style/SquareButton"
+            android:text="1-10" />
+
+        <Button
+            android:id="@+id/btnRange1To50"
+            style="@style/SquareButton"
+            android:text="1-50" />
+
+        <Button
+            android:id="@+id/btnRange1To100"
+            style="@style/SquareButton"
+            android:text="1-100" />
+
+        <Button
+            android:id="@+id/btnRange1To500"
+            style="@style/SquareButton"
+            android:text="1-500" />
+    </GridLayout>
+
+    <!-- Ряд для операций -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:rowCount="1"
+        android:columnCount="4">
+
+        <Button
+            android:id="@+id/btnAddition"
+            style="@style/SquareButton"
+            android:text="Сложение" />
+
+        <Button
+            android:id="@+id/btnSubtraction"
+            style="@style/SquareButton"
+            android:text="Вычитание" />
+
+        <Button
+            android:id="@+id/btnMultiplication"
+            style="@style/SquareButton"
+            android:text="Умножение" />
+
+        <Button
+            android:id="@+id/btnDivision"
+            style="@style/SquareButton"
+            android:text="Деление" />
+    </GridLayout>
+
+</LinearLayout>
